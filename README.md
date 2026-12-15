@@ -5,7 +5,7 @@ PC(Windows)와 아이폰에서 날짜별 메모를 함께 보는 개인용 달�
 
 ## 내려받기
 
-- 최신 버전(0.9.59): [CalendarFIF-win32-x64.zip](https://github.com/wlsvy19/CalendarFIF-Release/releases/latest/download/CalendarFIF-win32-x64.zip)
+- 최신 버전(0.9.60): [CalendarFIF-win32-x64.zip](https://github.com/wlsvy19/CalendarFIF-Release/releases/latest/download/CalendarFIF-win32-x64.zip)
 - 모든 버전: [Releases](https://github.com/wlsvy19/CalendarFIF-Release/releases)
 
 ## 설치 (Windows 10/11, x64)
